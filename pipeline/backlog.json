@@ -1,7 +1,7 @@
 {
   "nome": "backlog do projeto — consulta processual DataJud/DJEN",
   "gerado_por": "pipeline/factory.py 1.0.0 (SQLite ⇄ backlog.json)",
-  "gerado_em": "2026-12-08T22:46:27Z",
+  "gerado_em": "2026-12-10T01:56:30Z",
   "issues": [
     {
       "id": "ISSUE-001",
@@ -1145,12 +1145,33 @@
       "entregavel": "entrega de ISSUE-056 executada conforme a instrução, com sucesso testado",
       "instrucao_teste": "make testes",
       "instrucao_desenvolvimento": "executar a entrada correspondente ao evento que gerou a issue / rodar o gate (make gates) e o teste indicado em instrucao_teste / corrigir até o teste passar (fix/debug) — a issue só fecha COMPLETADA com sucesso testado / marcar com `python3 pipeline/gate.py issue --marcar` (grava evidência e a data de conclusão)",
-      "status": "pendente",
+      "status": "concluida",
       "depende_de": [
         "ISSUE-055"
       ],
       "origem": "fábrica (próxima indexada)",
       "criada_em": "2026-12-08T22:46:27Z",
+      "concluida_em": "2026-12-10T01:56:30Z",
+      "evidencias": [
+        {
+          "sucesso": "COMPLETADA",
+          "quando": "2026-12-10T01:56:30Z"
+        }
+      ]
+    },
+    {
+      "id": "ISSUE-057",
+      "indice": 57,
+      "titulo": "pendência 57 (gerada pela fábrica)",
+      "entregavel": "entrega de ISSUE-057 executada conforme a instrução, com sucesso testado",
+      "instrucao_teste": "make testes",
+      "instrucao_desenvolvimento": "executar a entrada correspondente ao evento que gerou a issue / rodar o gate (make gates) e o teste indicado em instrucao_teste / corrigir até o teste passar (fix/debug) — a issue só fecha COMPLETADA com sucesso testado / marcar com `python3 pipeline/gate.py issue --marcar` (grava evidência e a data de conclusão)",
+      "status": "pendente",
+      "depende_de": [
+        "ISSUE-056"
+      ],
+      "origem": "fábrica (próxima indexada)",
+      "criada_em": "2026-12-10T01:56:30Z",
       "concluida_em": null,
       "evidencias": []
     }

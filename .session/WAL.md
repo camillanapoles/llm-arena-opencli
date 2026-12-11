@@ -75,3 +75,4 @@
 2026-12-08T00:58:08Z | igc(ci) | CONTINUE | pipeline concluído (run_id=47958119330) | C1: append WAL + recompute CHECKPOINT | pipeline gates verde (run 47958119330) | 6ecac5f
 2026-12-08T22:46:36Z | igc(ci) | CONTINUE | pipeline concluído (run_id=48179496827) | C1: append WAL + recompute CHECKPOINT | pipeline gates verde (run 48179496827) | 7d9a903
 2026-12-10T01:56:40Z | igc(ci) | CONTINUE | pipeline concluído (run_id=48452196723) | C1: append WAL + recompute CHECKPOINT | pipeline gates verde (run 48452196723) | 3e6aab8
+2026-12-11T04:59:25Z | igc(ci) | CONTINUE | pipeline concluído (run_id=48717023843) | C1: append WAL + recompute CHECKPOINT | pipeline gates verde (run 48717023843) | 7662362

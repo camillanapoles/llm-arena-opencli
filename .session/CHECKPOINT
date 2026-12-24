@@ -1,6 +1,6 @@
-id_conteudo=44ca814
-wal=e8d589a6f972236c917db5ecace90c58f8c9cd4d5537c7bcc49833d913be46a8
-entradas=81
+id_conteudo=af0bc07
+wal=8f2976f600cf965a20e0101507e7134310afea673c1198158fa3154651282416
+entradas=82
 estado=CONTINUE
-atualizado_em=2026-12-23T18:24:42Z
+atualizado_em=2026-12-24T18:04:20Z
 convencao=id_conteudo = último commit de trabalho verificado (acceptance verde); o commit que grava o CHECKPOINT é a assinatura (diff = apenas .session/ + registry)

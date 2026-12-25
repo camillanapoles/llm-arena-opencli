@@ -4,9 +4,9 @@
 linhagens:
   d917b13b:
     branch: "arena/d917b13b-llm-arena-opencli"
-    checkpoint_ref: "af0bc07"
+    checkpoint_ref: "6fafc16"
     ativa: true
-    checkpoint_em: "2026-12-24T18:04:20Z"
+    checkpoint_em: "2026-12-25T18:03:55Z"
     descricao: "sessão Arena — driver de automação (Node/TS + WASM) + unificação das duas pilhas; IGC v2.1 (A2': linhagem designada em runtime que proíbe criar branch)"
     sessao: "d917b13b"
     pr: "1"
